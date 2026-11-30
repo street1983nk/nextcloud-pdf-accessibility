@@ -25,7 +25,7 @@ dev = [
     "pytest-asyncio==1.5.0",
     "pytest-cov==7.1.0",
     # starlette.testclient needs it; src never imports it.
-    "httpx==0.28.1",
+    "httpx==0.29.0",
 ]
 
 [build-system]
