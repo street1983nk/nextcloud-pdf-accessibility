@@ -13,12 +13,12 @@ dependencies = [
     # requests, /enabled, /heartbeat, /init, declarative settings); the sync API
     # disappears in 0.31.0, so only the async entry points are used.
     "nc-py-api[app]==0.31.0",
-    "fastapi==0.165.0",
+    "fastapi==0.167.0",
 ]
 
 [dependency-groups]
 dev = [
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "pyright==1.1.414",
     "vulture==2.16",
     "pytest==9.2.0",
