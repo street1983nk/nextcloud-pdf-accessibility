@@ -53,7 +53,6 @@ Prérequis :
 	<website>https://github.com/street1983nk/nextcloud-pdf-accessibility</website>
 	<bugs>https://github.com/street1983nk/nextcloud-pdf-accessibility/issues</bugs>
 	<repository type="git">https://github.com/street1983nk/nextcloud-pdf-accessibility.git</repository>
-	<donation type="paypal">https://paypal.me/KhaledCherifDev</donation>
 	<dependencies>
 		<nextcloud min-version="33" max-version="35"/>
 	</dependencies>
